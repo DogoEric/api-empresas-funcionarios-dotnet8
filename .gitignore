@@ -1,0 +1,53 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.suo
+*.csproj.user
+*.cache
+
+# MSTest
+*.TestResults/
+
+# NuGet
+packages/
+*.nupkg
+
+# .NET Core
+*.dbmdl
+*.dbproj.schemaview.xml
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# StyleCop
+StyleCopReport.xml
+
+# Files built by Visual Studio
+*_i.cs
+*_g.cs
+*.filenesting.manifest
+*.ref.cs
+
+# Configuration files that might contain secrets
+appsettings.Development.json
+appsettings.Production.json
+
+# Logs
+*.log
+
+# Environment-specific files
+.env
